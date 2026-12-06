@@ -1,0 +1,20 @@
+{
+  "name": "netherstar-website",
+  "version": "1.0.0",
+  "description": "NetherStar — Obsidian launcher hub & curated Minecraft mod library.",
+  "private": true,
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "eslint": "^9.14.0",
+    "prettier": "^3.4.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

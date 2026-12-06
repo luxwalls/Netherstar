@@ -1,0 +1,61 @@
+appId: com.netherstar.launcher
+productName: NetherStar Launcher
+copyright: Copyright © 2026 NetherStar
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+
+extraResources:
+  - from: public/cosmetics
+    to: cosmetics
+    filter:
+      - '**/*'
+
+win:
+  icon: build/icon.ico
+  artifactName: NetherStar-${type}-${version}.${ext}
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+
+nsis:
+  artifactName: NetherStar-Setup-${version}.${ext}
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: NetherStar Launcher
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  deleteAppDataOnUninstall: false
+
+portable:
+  artifactName: NetherStar-Portable-${version}.${ext}
+
+mac:
+  icon: build/icon.png
+  category: public.app-category.games
+  artifactName: NetherStar-${version}-${arch}.${ext}
+  target:
+    - dmg
+    - zip
+
+linux:
+  icon: build/icon.png
+  category: Game
+  artifactName: NetherStar-${version}-${arch}.${ext}
+  target:
+    - AppImage
+    - deb

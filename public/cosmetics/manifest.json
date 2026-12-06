@@ -1,0 +1,327 @@
+{
+  "generatedAt": "2026-12-06T13:40:52.528Z",
+  "skins": [
+    {
+      "id": "nether-star",
+      "name": "Nether Star",
+      "description": "Obsidian armor infused with radiant white-silver beacon starlight.",
+      "accent": "#F8FAFC",
+      "primary": "#111116",
+      "url": "/cosmetics/skins/nether-star.png"
+    },
+    {
+      "id": "obsidian-knight",
+      "name": "Obsidian Knight",
+      "description": "Heavy polished obsidian plate etched with silver filigree.",
+      "accent": "#C4B5FD",
+      "primary": "#14111B",
+      "url": "/cosmetics/skins/obsidian-knight.png"
+    },
+    {
+      "id": "wither-core",
+      "name": "Wither Core",
+      "description": "Charred basalt ribcage pulsing with pale ash-grey soul energy.",
+      "accent": "#E4E4E7",
+      "primary": "#121212",
+      "url": "/cosmetics/skins/wither-core.png"
+    },
+    {
+      "id": "void-walker",
+      "name": "Void Walker",
+      "description": "Deep starless shroud woven from End dimension horizon silk.",
+      "accent": "#A5B4FC",
+      "primary": "#090910",
+      "url": "/cosmetics/skins/void-walker.png"
+    },
+    {
+      "id": "soul-flame",
+      "name": "Soul Flame",
+      "description": "Valley of Souls spectral mantle burning with cold cyan embers.",
+      "accent": "#67E8F9",
+      "primary": "#0F172A",
+      "url": "/cosmetics/skins/soul-flame.png"
+    },
+    {
+      "id": "crimson-warden",
+      "name": "Crimson Warden",
+      "description": "Nether fortress guard plated in deep ruby and dark iron.",
+      "accent": "#FCA5A5",
+      "primary": "#1F1115",
+      "url": "/cosmetics/skins/crimson-warden.png"
+    },
+    {
+      "id": "end-sentinel",
+      "name": "End Sentinel",
+      "description": "Purpur-trimmed citadel guardian with violet ocular visor.",
+      "accent": "#E9D5FF",
+      "primary": "#191324",
+      "url": "/cosmetics/skins/end-sentinel.png"
+    },
+    {
+      "id": "silver-paladin",
+      "name": "Silver Paladin",
+      "description": "Burnished platinum mail crafted for high-altitude skybridges.",
+      "accent": "#F8FAFC",
+      "primary": "#334155",
+      "url": "/cosmetics/skins/silver-paladin.png"
+    },
+    {
+      "id": "basalt-golem",
+      "name": "Basalt Golem",
+      "description": "Volcanic hexagonal stonework bound by glowing magma veins.",
+      "accent": "#FDBA74",
+      "primary": "#1C1917",
+      "url": "/cosmetics/skins/basalt-golem.png"
+    },
+    {
+      "id": "amethyst-sage",
+      "name": "Amethyst Sage",
+      "description": "Geode crystal vestments resonating with harmonic chime shards.",
+      "accent": "#DDD6FE",
+      "primary": "#1E162B",
+      "url": "/cosmetics/skins/amethyst-sage.png"
+    },
+    {
+      "id": "netherite-vanguard",
+      "name": "Netherite Vanguard",
+      "description": "Ancient debris alloy forged in bastion remnant crucibles.",
+      "accent": "#D4D4D8",
+      "primary": "#1E1B1C",
+      "url": "/cosmetics/skins/netherite-vanguard.png"
+    },
+    {
+      "id": "prismarine-diver",
+      "name": "Prismarine Diver",
+      "description": "Ocean monument expedition suit with sea-lantern visor.",
+      "accent": "#99F6E4",
+      "primary": "#0E2429",
+      "url": "/cosmetics/skins/prismarine-diver.png"
+    },
+    {
+      "id": "emerald-alchemist",
+      "name": "Emerald Alchemist",
+      "description": "Scholars robe trimmed with refined villager trade emerald.",
+      "accent": "#86EFAC",
+      "primary": "#0F221A",
+      "url": "/cosmetics/skins/emerald-alchemist.png"
+    },
+    {
+      "id": "frost-revenant",
+      "name": "Frost Revenant",
+      "description": "Packed-ice citadel wanderer cloaked in glacial slate.",
+      "accent": "#BAE6FD",
+      "primary": "#131C26",
+      "url": "/cosmetics/skins/frost-revenant.png"
+    },
+    {
+      "id": "gilded-piglin",
+      "name": "Gilded Bastion",
+      "description": "Blackstone brigand armor inlaid with polished gold trim.",
+      "accent": "#FDE68A",
+      "primary": "#1C1917",
+      "url": "/cosmetics/skins/gilded-piglin.png"
+    },
+    {
+      "id": "copper-artificer",
+      "name": "Copper Artificer",
+      "description": "Oxidized redstone engineer rig with brass-toned pauldrons.",
+      "accent": "#5EEAD4",
+      "primary": "#231712",
+      "url": "/cosmetics/skins/copper-artificer.png"
+    },
+    {
+      "id": "sculk-stalker",
+      "name": "Sculk Stalker",
+      "description": "Deep Dark acoustic stealth suit echoing warden sensor veins.",
+      "accent": "#2DD4BF",
+      "primary": "#071318",
+      "url": "/cosmetics/skins/sculk-stalker.png"
+    },
+    {
+      "id": "phantom-ranger",
+      "name": "Phantom Ranger",
+      "description": "High-sky nocturnal cloak patterned after midnight membrane.",
+      "accent": "#93C5FD",
+      "primary": "#0F1322",
+      "url": "/cosmetics/skins/phantom-ranger.png"
+    },
+    {
+      "id": "solar-archon",
+      "name": "Solar Archon",
+      "description": "Sunlit sandstone & alabaster robes with radiant gold crest.",
+      "accent": "#FDE047",
+      "primary": "#241D14",
+      "url": "/cosmetics/skins/solar-archon.png"
+    },
+    {
+      "id": "astral-monk",
+      "name": "Astral Monk",
+      "description": "Monochrome celestial vestments woven with white-silver thread.",
+      "accent": "#F1F5F9",
+      "primary": "#18181B",
+      "url": "/cosmetics/skins/astral-monk.png"
+    }
+  ],
+  "capes": [
+    {
+      "id": "nether-star-cape",
+      "name": "Nether Star Mantle",
+      "description": "Matching Nether Star obsidian cape sigil.",
+      "accent": "#F8FAFC",
+      "primary": "#111116",
+      "url": "/cosmetics/capes/nether-star-cape.png"
+    },
+    {
+      "id": "obsidian-knight-cape",
+      "name": "Obsidian Knight Mantle",
+      "description": "Matching Obsidian Knight obsidian cape sigil.",
+      "accent": "#C4B5FD",
+      "primary": "#14111B",
+      "url": "/cosmetics/capes/obsidian-knight-cape.png"
+    },
+    {
+      "id": "wither-core-cape",
+      "name": "Wither Core Mantle",
+      "description": "Matching Wither Core obsidian cape sigil.",
+      "accent": "#E4E4E7",
+      "primary": "#121212",
+      "url": "/cosmetics/capes/wither-core-cape.png"
+    },
+    {
+      "id": "void-walker-cape",
+      "name": "Void Walker Mantle",
+      "description": "Matching Void Walker obsidian cape sigil.",
+      "accent": "#A5B4FC",
+      "primary": "#090910",
+      "url": "/cosmetics/capes/void-walker-cape.png"
+    },
+    {
+      "id": "soul-flame-cape",
+      "name": "Soul Flame Mantle",
+      "description": "Matching Soul Flame obsidian cape sigil.",
+      "accent": "#67E8F9",
+      "primary": "#0F172A",
+      "url": "/cosmetics/capes/soul-flame-cape.png"
+    },
+    {
+      "id": "crimson-warden-cape",
+      "name": "Crimson Warden Mantle",
+      "description": "Matching Crimson Warden obsidian cape sigil.",
+      "accent": "#FCA5A5",
+      "primary": "#1F1115",
+      "url": "/cosmetics/capes/crimson-warden-cape.png"
+    },
+    {
+      "id": "end-sentinel-cape",
+      "name": "End Sentinel Mantle",
+      "description": "Matching End Sentinel obsidian cape sigil.",
+      "accent": "#E9D5FF",
+      "primary": "#191324",
+      "url": "/cosmetics/capes/end-sentinel-cape.png"
+    },
+    {
+      "id": "silver-paladin-cape",
+      "name": "Silver Paladin Mantle",
+      "description": "Matching Silver Paladin obsidian cape sigil.",
+      "accent": "#F8FAFC",
+      "primary": "#334155",
+      "url": "/cosmetics/capes/silver-paladin-cape.png"
+    },
+    {
+      "id": "basalt-golem-cape",
+      "name": "Basalt Golem Mantle",
+      "description": "Matching Basalt Golem obsidian cape sigil.",
+      "accent": "#FDBA74",
+      "primary": "#1C1917",
+      "url": "/cosmetics/capes/basalt-golem-cape.png"
+    },
+    {
+      "id": "amethyst-sage-cape",
+      "name": "Amethyst Sage Mantle",
+      "description": "Matching Amethyst Sage obsidian cape sigil.",
+      "accent": "#DDD6FE",
+      "primary": "#1E162B",
+      "url": "/cosmetics/capes/amethyst-sage-cape.png"
+    },
+    {
+      "id": "netherite-vanguard-cape",
+      "name": "Netherite Vanguard Mantle",
+      "description": "Matching Netherite Vanguard obsidian cape sigil.",
+      "accent": "#D4D4D8",
+      "primary": "#1E1B1C",
+      "url": "/cosmetics/capes/netherite-vanguard-cape.png"
+    },
+    {
+      "id": "prismarine-diver-cape",
+      "name": "Prismarine Diver Mantle",
+      "description": "Matching Prismarine Diver obsidian cape sigil.",
+      "accent": "#99F6E4",
+      "primary": "#0E2429",
+      "url": "/cosmetics/capes/prismarine-diver-cape.png"
+    },
+    {
+      "id": "emerald-alchemist-cape",
+      "name": "Emerald Alchemist Mantle",
+      "description": "Matching Emerald Alchemist obsidian cape sigil.",
+      "accent": "#86EFAC",
+      "primary": "#0F221A",
+      "url": "/cosmetics/capes/emerald-alchemist-cape.png"
+    },
+    {
+      "id": "frost-revenant-cape",
+      "name": "Frost Revenant Mantle",
+      "description": "Matching Frost Revenant obsidian cape sigil.",
+      "accent": "#BAE6FD",
+      "primary": "#131C26",
+      "url": "/cosmetics/capes/frost-revenant-cape.png"
+    },
+    {
+      "id": "gilded-piglin-cape",
+      "name": "Gilded Bastion Mantle",
+      "description": "Matching Gilded Bastion obsidian cape sigil.",
+      "accent": "#FDE68A",
+      "primary": "#1C1917",
+      "url": "/cosmetics/capes/gilded-piglin-cape.png"
+    },
+    {
+      "id": "copper-artificer-cape",
+      "name": "Copper Artificer Mantle",
+      "description": "Matching Copper Artificer obsidian cape sigil.",
+      "accent": "#5EEAD4",
+      "primary": "#231712",
+      "url": "/cosmetics/capes/copper-artificer-cape.png"
+    },
+    {
+      "id": "sculk-stalker-cape",
+      "name": "Sculk Stalker Mantle",
+      "description": "Matching Sculk Stalker obsidian cape sigil.",
+      "accent": "#2DD4BF",
+      "primary": "#071318",
+      "url": "/cosmetics/capes/sculk-stalker-cape.png"
+    },
+    {
+      "id": "phantom-ranger-cape",
+      "name": "Phantom Ranger Mantle",
+      "description": "Matching Phantom Ranger obsidian cape sigil.",
+      "accent": "#93C5FD",
+      "primary": "#0F1322",
+      "url": "/cosmetics/capes/phantom-ranger-cape.png"
+    },
+    {
+      "id": "solar-archon-cape",
+      "name": "Solar Archon Mantle",
+      "description": "Matching Solar Archon obsidian cape sigil.",
+      "accent": "#FDE047",
+      "primary": "#241D14",
+      "url": "/cosmetics/capes/solar-archon-cape.png"
+    },
+    {
+      "id": "astral-monk-cape",
+      "name": "Astral Monk Mantle",
+      "description": "Matching Astral Monk obsidian cape sigil.",
+      "accent": "#F1F5F9",
+      "primary": "#18181B",
+      "url": "/cosmetics/capes/astral-monk-cape.png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "NetherStar Launcher",
+  "description": "Standalone Minecraft launcher with Modrinth integration, Adoptium Java management, and 3D skin and cape wardrobe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

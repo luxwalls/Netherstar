@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#09090B">
+<title>NetherStar Server — Official NetherStar Minecraft Server</title>
+<meta name="description" content="Join the official NetherStar Minecraft server, hosted free on Aternos. Java Edition. Launch with NetherStar Launcher.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Cpath d='M32 6 L37.8 26.2 L58 32 L37.8 37.8 L32 58 L26.2 37.8 L6 32 L26.2 26.2 Z' fill='%23F8FAFC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09090B;
+  --surface:#121216;
+  --stroke:#1E1E24;
+  --stroke-strong:#2E2E38;
+  --txt:#F8FAFC;
+  --dim:#94A3B8;
+  --muted:#64748B;
+  --glow-s:0 0 14px rgba(248,250,252,0.22),0 0 32px rgba(248,250,252,0.1);
+  --glow-l:0 0 24px rgba(248,250,252,0.28),0 0 64px rgba(248,250,252,0.14);
+  --btn-glow:0 0 24px rgba(255,255,255,0.14);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{
+  position:relative;background:var(--bg);color:var(--txt);min-height:100dvh;
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden;
+  animation:pageIn .45s ease both;
+}
+@keyframes pageIn{from{opacity:0}to{opacity:1}}
+body.fading{animation:pageOut .25s ease forwards}
+@keyframes pageOut{to{opacity:0}}
+a{color:var(--txt)}
+
+.ambient-art{
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+}
+.ambient-art img{
+  width:100%;height:100%;object-fit:cover;object-position:center 36%;
+  opacity:0.24;filter:contrast(1.08);
+}
+.ambient-art::after{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(65% 58% at 50% 25%,rgba(9,9,11,0.45) 0%,rgba(9,9,11,0.92) 72%,#09090B 100%);
+}
+
+.shimmer-text{
+  background:linear-gradient(110deg,#cbd5e1 0%,#f8fafc 28%,#94a3b8 54%,#ffffff 78%,#cbd5e1 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shimmer 6s ease-in-out infinite;
+}
+@keyframes shimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+#splash{
+  position:fixed;inset:0;z-index:400;background:#09090B;
+  display:grid;place-items:center;transition:opacity .75s ease;contain:paint;
+  animation:splashAutoGone .75s ease 2.6s forwards;
+}
+#splash.gone{opacity:0;pointer-events:none;visibility:hidden}
+@keyframes splashAutoGone{to{opacity:0;visibility:hidden;pointer-events:none}}
+.splash-inner{text-align:center;padding:24px;max-width:92vw}
+.splash-star{
+  width:52px;height:52px;margin:0 auto 18px;
+  filter:drop-shadow(0 0 18px rgba(248,250,252,0.55));
+  animation:starSpin 3s cubic-bezier(.16,1,.3,1) both;
+}
+@keyframes starSpin{0%{opacity:0;transform:scale(.65) rotate(-45deg)}60%{opacity:1;transform:scale(1.06) rotate(6deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+.ns-word{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:clamp(28px,7vw,70px);color:#F8FAFC;
+  letter-spacing:.08em;line-height:1.15;
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;
+  text-shadow:var(--glow-l);
+}
+.ns-word .wrd{display:inline-flex;white-space:nowrap}
+.ns-word span{display:inline-block;opacity:0;transform:translateY(22px);animation:letterIn .5s cubic-bezier(.16,1,.3,1) forwards}
+.ns-word .sp{width:.4em}
+@keyframes letterIn{to{opacity:1;transform:none}}
+.splash-line{
+  width:min(360px,62vw);height:1px;background:linear-gradient(90deg,transparent,#F8FAFC,transparent);
+  margin:22px auto 0;transform:scaleX(0);transform-origin:50% 50%;
+  animation:lineGrow .8s cubic-bezier(.6,0,.4,1) .4s forwards;
+}
+@keyframes lineGrow{to{transform:scaleX(1)}}
+.splash-credit{margin-top:20px;font-size:13px;letter-spacing:.28em;color:var(--dim);opacity:0;text-transform:lowercase;animation:creditIn .7s ease .75s forwards}
+@keyframes creditIn{to{opacity:.9}}
+.splash-founder{margin-top:10px;font-family:'JetBrains Mono',monospace;font-weight:600;font-size:11px;letter-spacing:.22em;color:#F8FAFC;text-transform:lowercase;opacity:0;animation:creditIn .7s ease 1.05s forwards}
+
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:calc(12px + env(safe-area-inset-top, 0px)) clamp(16px,4vw,42px) 12px;
+  background:rgba(9,9,11,0.84);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--stroke);
+}
+.back{
+  display:inline-flex;align-items:center;gap:8px;min-height:40px;
+  color:var(--dim);text-decoration:none;font-weight:600;font-size:13px;
+  padding:8px 14px;border-radius:10px;border:1px solid var(--stroke);background:var(--surface);
+  white-space:nowrap;flex-shrink:0;transition:color .2s,border-color .2s;
+}
+.back:hover{color:#F8FAFC;border-color:var(--stroke-strong)}
+.top-cta{
+  display:inline-flex;align-items:center;gap:8px;min-height:40px;
+  font-weight:700;font-size:13px;color:#09090B;background:#F8FAFC;
+  border-radius:10px;padding:9px 16px;text-decoration:none;white-space:nowrap;flex-shrink:0;
+  box-shadow:var(--btn-glow);transition:background-color .18s,transform .18s;
+}
+.top-cta:hover{background:#fff;transform:translateY(-1px)}
+
+.wrap{position:relative;z-index:1;max-width:min(820px, 94vw);margin:0 auto;padding:clamp(96px, 14vh, 130px) clamp(16px, 4vw, 24px) 76px}
+h1{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:clamp(32px,6.5vw,60px);letter-spacing:-0.02em;text-align:center;text-wrap:balance;
+}
+.sub{margin-top:14px;color:#CBD5E1;font-size:clamp(14px,2.2vw,17px);text-align:center;line-height:1.65;max-width:580px;margin-left:auto;margin-right:auto}
+
+.ip-box{
+  position:relative;overflow:hidden;
+  margin:34px auto 0;max-width:560px;display:flex;align-items:center;gap:12px;
+  padding:12px 12px 12px 20px;background:var(--surface);
+  border:1px solid var(--stroke-strong);border-radius:14px;
+  box-shadow:0 0 32px rgba(255,255,255,0.06);
+}
+.ip-box::before{
+  content:'';position:absolute;top:0;left:15%;right:15%;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(248,250,252,0.35),transparent);
+}
+.ip-box .ip{
+  flex:1;min-width:0;font-family:'JetBrains Mono',monospace;font-weight:600;
+  font-size:clamp(13px,2.8vw,18px);color:#F8FAFC;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.ip-box button{
+  flex:none;font-family:inherit;font-weight:700;font-size:12px;min-height:40px;
+  color:#09090B;background:#F8FAFC;border:none;border-radius:10px;
+  cursor:pointer;padding:10px 18px;box-shadow:var(--btn-glow);
+  white-space:nowrap;flex-shrink:0;transition:transform .18s,background-color .18s;
+}
+.ip-box button:hover{background:#fff;transform:translateY(-1px)}
+.ip-box button.copied{background:#E2E8F0}
+
+.steps{margin-top:38px;display:grid;gap:14px}
+.step{
+  display:flex;gap:18px;align-items:flex-start;
+  background:var(--surface);border:1px solid var(--stroke);border-radius:14px;
+  padding:clamp(18px,3vw,24px);transition:border-color .2s;
+}
+.step:hover{border-color:rgba(248,250,252,0.22)}
+.step .num{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:18px;color:#F8FAFC;flex:none;padding-top:2px}
+.step h3{font-family:'Outfit',sans-serif;font-size:16px;font-weight:700;color:#F8FAFC}
+.step p{margin-top:6px;font-size:13.5px;color:var(--dim);line-height:1.65}
+.step a{color:#F8FAFC;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+
+.wake{
+  margin-top:26px;background:var(--surface);border:1px solid var(--stroke);
+  border-radius:14px;padding:18px 22px;font-size:13.5px;color:var(--dim);line-height:1.7;
+}
+.wake b{color:#F8FAFC}
+.note{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.7;text-align:center;max-width:580px;margin-left:auto;margin-right:auto}
+.note b{color:var(--dim)}
+
+footer{position:relative;z-index:1;border-top:1px solid var(--stroke);padding:28px 20px calc(28px + env(safe-area-inset-bottom, 0px));text-align:center;font-size:12px;color:var(--muted)}
+footer b{color:#F8FAFC;font-weight:600}
+footer a{color:var(--dim);text-decoration:underline;text-underline-offset:3px}
+footer a:hover{color:#F8FAFC}
+
+@media (max-width:520px){
+  .ip-box{flex-direction:column;align-items:stretch;padding:14px}
+  .ip-box .ip{text-align:center}
+  .ip-box button{width:100%;min-height:44px}
+  .step{gap:14px}
+}
+</style>
+</head>
+<body>
+<div class="ambient-art" aria-hidden="true">
+  <img src="assets/obsidian-monolith.jpg" alt="" decoding="async" referrerpolicy="no-referrer">
+</div>
+<div id="splash"><div class="splash-inner">
+  <svg class="splash-star" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <path d="M32 4 L37.8 26.2 L60 32 L37.8 37.8 L32 60 L26.2 37.8 L4 32 L26.2 26.2 Z" fill="#F8FAFC"/>
+  </svg>
+  <div class="ns-word" id="splashWord"></div>
+  <div class="splash-line"></div>
+  <div class="splash-credit">official minecraft server</div>
+  <div class="splash-founder">founder · farzan</div>
+</div></div>
+
+<header class="topbar">
+  <a class="back" href="index.html">&larr; NetherStar</a>
+  <a class="top-cta" href="index.html?launcher=1">Download Launcher</a>
+</header>
+
+<main class="wrap">
+  <h1 class="shimmer-text">NETHERSTAR SERVER</h1>
+  <p class="sub">The official NetherStar Minecraft Java Edition community server — free to join with your Minecraft account, hosted on Aternos.</p>
+
+  <div class="ip-box">
+    <span class="ip" id="ipText">dsangersdev.aternos.me</span>
+    <button id="copyBtn" type="button">Copy IP</button>
+  </div>
+
+  <div class="steps">
+    <div class="step"><div class="num">01</div><div>
+      <h3>Wake the server if sleeping</h3>
+      <p>Free hosting pauses when empty. Open the <a id="wakeLink" href="https://aternos.org" target="_blank" rel="noopener">Aternos panel</a>, press <b style="color:#F8FAFC">Start</b>, and allow ~1–2 minutes for world load.</p>
+    </div></div>
+    <div class="step"><div class="num">02</div><div>
+      <h3>Launch via NetherStar or Java Edition</h3>
+      <p>Start Minecraft using the <a href="index.html?launcher=1">NetherStar Launcher</a> (enable <b style="color:#F8FAFC">Potato FPS Boost</b> for ultra-low RAM laptops) or the standard Java launcher with your Microsoft account.</p>
+    </div></div>
+    <div class="step"><div class="num">03</div><div>
+      <h3>Multiplayer &rarr; Add Server</h3>
+      <p>Paste <code style="font-family:'JetBrains Mono',monospace;color:#F8FAFC">dsangersdev.aternos.me</code> into the server address box and connect.</p>
+    </div></div>
+  </div>
+
+  <div class="wake"><b>Server status tip:</b> Because Aternos sleeps inactive servers, initial wake-up takes roughly a minute. Once online, all connected players stay active smoothly.</div>
+  <p class="note"><b>Account notice:</b> Joining Java Edition servers requires an official Microsoft/Mojang Minecraft account. NetherStar provides the standalone launcher, server host info, and curated performance mods.</p>
+</main>
+
+<footer><b>NETHERSTAR</b> · official community server · free hosting by <a href="https://aternos.org" target="_blank" rel="noopener">Aternos</a></footer>
+
+<script>
+const splashWord = document.getElementById('splashWord');
+'NETHERSTAR SERVER'.split(' ').forEach((w, wi) => {
+  const wrd = document.createElement('span');
+  wrd.className = 'wrd';
+  [...w].forEach((ch, i) => {
+    const s = document.createElement('span');
+    s.textContent = ch;
+    s.style.animationDelay = (wi * 0.35 + i * 0.04) + 's';
+    wrd.appendChild(s);
+  });
+  splashWord.appendChild(wrd);
+  if (wi === 0) {
+    const sp = document.createElement('span');
+    sp.className = 'sp';
+    splashWord.appendChild(sp);
+  }
+});
+setTimeout(() => document.getElementById('splash').classList.add('gone'), 2200);
+
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href*=".html"]');
+  if (!a || a.target === '_blank') return;
+  const url = a.getAttribute('href');
+  if (!url) return;
+  e.preventDefault();
+  document.body.classList.add('fading');
+  setTimeout(() => { location.href = a.href; }, 240);
+});
+
+const SERVER_IP = 'dsangersdev.aternos.me';
+const ATERNOS_PANEL = 'https://aternos.org';
+const ipText = document.getElementById('ipText');
+const copyBtn = document.getElementById('copyBtn');
+ipText.textContent = SERVER_IP;
+document.getElementById('wakeLink').href = ATERNOS_PANEL;
+
+copyBtn.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(SERVER_IP); } catch { /* clipboard optional */ }
+  const old = copyBtn.textContent;
+  copyBtn.textContent = 'Copied ✓';
+  copyBtn.classList.add('copied');
+  setTimeout(() => {
+    copyBtn.textContent = old;
+    copyBtn.classList.remove('copied');
+  }, 1600);
+});
+</script>
+</body>
+</html>
